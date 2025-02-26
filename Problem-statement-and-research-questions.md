@@ -5,7 +5,6 @@ This research project aims to create a model that focuses on the Nobel Prize win
 * Geographical origins
 * Gender
 * Educational background
-* Career
-* Significant collaboration
-* Contribution after winning the Nobel Prize (post-Nobel contributions) 
-* Evolution of the Nobel Prize over the time
+* Career trajectory 
+* Significant publications and collaboration
+* Post-Nobel contributions
