@@ -1,4 +1,4 @@
-Welcome to the Nobel_winners_in_physics_and_chemistry wiki!
+
 # Nobel laureates in Physics and Chemistry
 ## Information system
 ### Exploration phase
